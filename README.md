@@ -385,9 +385,3 @@ When integrating PulseTrack into a real website:
 - Automated testing
 - Improved validation and error handling
 
-
-GitHub: https://github.com/MULLANGIROVAN
-
-## 📄 License
-
-No specific open-source license is declared by this README. Add a `LICENSE` file if you intend to distribute the project under a particular license.
