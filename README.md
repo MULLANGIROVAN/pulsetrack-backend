@@ -2,7 +2,7 @@
 
 PulseTrack Backend is a REST API service built with Node.js and Express.js that collects website interaction events, stores them in MongoDB, and provides analytics endpoints for the PulseTrack dashboard.
 
-The service supports page view tracking, click tracking, session analytics, event timelines, and click coordinate retrieval.
+The service supports page view tracking, click tracking, session analytics, event timelines, and click coordinate retrieval
 
 ## 🌐 Live Backend
 
