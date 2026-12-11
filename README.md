@@ -385,9 +385,6 @@ When integrating PulseTrack into a real website:
 - Automated testing
 - Improved validation and error handling
 
-## 👨‍💻 Author
-
-**Rovan**
 
 GitHub: https://github.com/MULLANGIROVAN
 
